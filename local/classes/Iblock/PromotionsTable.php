@@ -9,6 +9,7 @@ use Bitrix\Iblock\ElementTable;
 use Bitrix\Main\Entity\ExpressionField;
 use Bitrix\Main\DB\SqlExpression;
 use Bitrix\Main\Type\DateTime;
+use Bitrix\Iblock\ElementPropertyTable;
 
 class PromotionsTable extends \Bitrix\Iblock\ElementTable
 {

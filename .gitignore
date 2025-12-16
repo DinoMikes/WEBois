@@ -24,3 +24,7 @@ restore.php
 google.php
 yandex.php
 .htaccess
+/upload
+/bitrix/backup
+/bitrix/cache
+/bitrix/managed_cache

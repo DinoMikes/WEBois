@@ -17,10 +17,10 @@ class Promotions
             $result[] = [
                 'id' => $arr['ID'],
                 'code' => $arr['CODE'],
-                'image' => getFilePath($arr['IMAGE_VALUE']),
+                'image' => /*getFilePath*/($arr['IMAGE_VALUE']),
                 'title' => $arr['TITLE_VALUE'],
                 'badge' => $arr['BADGE_VALUE'],
-                'description' =>\Bitrix\Main\Web\Json::decode($arr['PREVIEW_DESCRIPTION_VALUE'] ?? '{}')['blocks'][0]['value'],
+                //'description' =>\Bitrix\Main\Web\Json::decode($arr['PREVIEW_DESCRIPTION_VALUE'] ?? '{}')['blocks'][0]['value'],
             ];
         }
 
@@ -36,18 +36,18 @@ class Promotions
                 'id' => $arr['ID'],
                 'code' => $arr['CODE'],
                 'date' => $arr['ACTIVE_FROM'] ? $arr['ACTIVE_FROM']->format('c') : null,
-                'image' => getFilePath($arr['IMAGE_VALUE']),
+                'image' => /*getFilePath*/($arr['IMAGE_VALUE']),
                 'title' => $arr['TITLE_VALUE'],
                 'badge' => $arr['BADGE_VALUE'],
-                'content' =>\Bitrix\Main\Web\Json::decode($arr['DETAIL_CONTENT_VALUE'] ?? '{}')['blocks'],
+                /*'content' =>\Bitrix\Main\Web\Json::decode($arr['DETAIL_CONTENT_VALUE'] ?? '{}')['blocks'],*/
             ];
 
-            foreach ($result['content'] as &$item) {
+            /*foreach ($result['content'] as &$item) {
                 if($item['name'] == 'iblock_elements' && $item['iblock_id'] == Constants::IB_PROMOCODES) {
                     $item['name'] = 'promocodes';
                     unset($item['iblock_id'], $item['element_ids']);
                 }
-            }
+            }*/
 
         }
 
